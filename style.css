@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    background-color: black;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.cabecalho a{
+    color: white;
+    text-decoration: none;
+}
+
+.receita_1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(192, 100, 39);
+}
+
+.receita_2{
+    display: flex;
+    align-items: center;
+    background-color: rgb(83, 35, 0);
+}
+
+.receita_2 img {
+    height: 434px;
+    width: 651px;
+    margin-right: 20px;
+}
+
+.rodape{
+    text-align: center;
+    height: 40px;
+    background-color: gray;
+    color: white;
+    padding-top: 20px;
+}
+
+@media (max-width:768px){
+    .cabecalho{
+        flex-direction: column;
+        height: 80px;
+        padding-top: 10px;
+        background-color: black;
+        padding-bottom: 10px;
+    }
+
+    .cabecalho a {
+        color: bisque;
+    }
+
+    h2 {
+        display: none;    
+    }
+
+    .receita_1{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .receita_1 img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .cabecalho a{
+        color: peru;
+    }
+
+    .receita_2{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .receita_2 img{
+        height: 163px;
+        width: 245px;
+    }
+}
+
+@media (max-width: 460px){
+    .receita_1{
+        flex-direction: column;
+        text-align: center;
+    }
+    .cabecalho{
+        background-color: rgb(8, 117, 168);
+    }
+
+    .receita_1 img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .cabecalho a{
+        color: peru;
+    }
+
+    .receita_2{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .receita_2 img{
+        height: 163px;
+        width: 245px;
+    }
+}
+
+@media (max-width: 375px){
+    .receita_1{
+        flex-direction: column;
+        text-align: center;
+    }
+    .cabecalho{
+        background-color: rgb(223, 184, 13);
+    }
+
+    .receita_1 img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .cabecalho a{
+        color: rgb(79, 5, 197);
+    }
+
+    .receita_2{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .receita_2 img{
+        height: 163px;
+        width: 245px;
+    }
+}
